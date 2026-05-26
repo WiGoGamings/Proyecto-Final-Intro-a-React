@@ -1,0 +1,60 @@
+:root {
+  --paper: #fdfbf7;
+  --surface: #e8f3f0;
+  --line: #c7d7d2;
+  --ink: #0f2a2b;
+  --muted: #4d6768;
+  --brand: #0f8b8d;
+  --brand-alt: #e17055;
+
+  --display: 'Sora', 'Trebuchet MS', 'Segoe UI', sans-serif;
+  --sans: 'Manrope', 'Segoe UI', sans-serif;
+
+  font-family: var(--sans);
+  line-height: 1.45;
+  font-weight: 500;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  color: var(--ink);
+  background:
+    radial-gradient(70% 80% at -10% -10%, rgba(15, 139, 141, 0.2), transparent 60%),
+    radial-gradient(45% 55% at 120% 0%, rgba(225, 112, 85, 0.22), transparent 60%),
+    var(--paper);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--display);
+  color: var(--ink);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 2vw + 1rem, 2.4rem);
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+p {
+  margin: 0;
+}
